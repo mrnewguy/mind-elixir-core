@@ -200,6 +200,9 @@ export interface MindElixirCtor {
 export default MindElixir as unknown as MindElixirCtor
 export { LEFT, RIGHT, SIDE, THEME, DARK_THEME } // bypass ssr error
 
+// answer formatting utilities
+export { formatAnswer, capAnswer, splitSentences, truncateToSentences } from './utils/answerFormat'
+
 // types
 export type * from './utils/pubsub'
 export type * from './types/index'

@@ -30,9 +30,13 @@
   <div id="map"></div>
   <div id="map2"></div>
   <script type="module">
-    import MindElixir from '/src/index.ts'
+    import MindElixir, { formatAnswer, capAnswer, splitSentences, truncateToSentences } from '/src/index.ts'
     window.MindElixir = MindElixir
     window.E = MindElixir.E
+    window.formatAnswer = formatAnswer
+    window.capAnswer = capAnswer
+    window.splitSentences = splitSentences
+    window.truncateToSentences = truncateToSentences
   </script>
 </body>
 
